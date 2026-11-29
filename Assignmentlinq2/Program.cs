@@ -21,6 +21,12 @@
 
             #endregion
 
+            #region q11
+            //var cheapestPrice =Source.ProductList.Min(product => product.UnitPrice);
+            //var mostExpensivePrice =Source.ProductList.Max(product => product.UnitPrice);
+            //Console.WriteLine($"Cheapest: {cheapestPrice}, Most expensive: {mostExpensivePrice}");
+            #endregion
+
         }
     }
 }
