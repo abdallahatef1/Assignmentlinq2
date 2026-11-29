@@ -10,6 +10,11 @@
             //Console.WriteLine(firstProductAbove50.ProductName);
             #endregion
 
+            #region q17
+            //var firstProductAbove500 = Source.ProductList.FirstOrDefault(product => product.UnitPrice > 500);
+            //Console.WriteLine(firstProductAbove500 == null ? "No product found" : firstProductAbove500.ProductName);
+            #endregion
+
         }
     }
 }
