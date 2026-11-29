@@ -15,6 +15,12 @@
             //Console.WriteLine(firstProductAbove500 == null ? "No product found" : firstProductAbove500.ProductName);
             #endregion
 
+            #region q10
+            //var totalUnitsInStock =Source.ProductList.Sum(product => product.UnitsInStock);
+            //Console.WriteLine(totalUnitsInStock);
+
+            #endregion
+
         }
     }
 }
