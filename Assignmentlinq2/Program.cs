@@ -46,6 +46,15 @@
             //    Console.WriteLine($"{product.ProductID} - {product.ProductName}");
 
             #endregion
+
+            #region q3
+            //var productsBelow25 =Source.ProductList
+            //    .OrderBy(product => product.UnitPrice)
+            //    .TakeWhile(product => product.UnitPrice < 25);
+            //foreach (var product in productsBelow25)
+            //    Console.WriteLine($"{product.ProductName} - {product.UnitPrice}");
+
+            #endregion
         }
 
     }
