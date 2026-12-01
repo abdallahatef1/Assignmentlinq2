@@ -156,6 +156,19 @@
             //Console.WriteLine($" Even numbers 1-30: {string.Join(", ", evenNumbers)}");
             #endregion
 
+            #region q20
+            //var productAndCustomerNames =Source.ProductList
+            //  .Take(3)
+            //  .Select(product => product.ProductName)
+            //  .Concat(Source.CustomerList.Take(3).Select(customer => customer.CustomerName));
+            //foreach (var name in productAndCustomerNames)
+            //    Console.WriteLine(name);
+
+            #endregion
+
+
+
+
 
 
 
