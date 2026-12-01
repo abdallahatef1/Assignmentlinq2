@@ -103,7 +103,21 @@
             //foreach (var category in categoriesWithMoreThan3Products)
             //    Console.WriteLine(category);
             #endregion
-            
+
+            #region q9
+            //var customersByCountry =
+            //from customer in Source.CustomerList
+            // group customer by customer.Country into countryGroup
+            //select new
+            //{
+            //  Country = countryGroup.Key,
+            //  Count = countryGroup.Count(),
+            //  TotalOrderValue = countryGroup.Sum(customer => customer.Orders.Sum(order => order.Total))
+            //};
+            //foreach (var item in customersByCountry)
+            //    Console.WriteLine($"{item.Country} | Count: {item.Count} | TotalOrderValue: {item.TotalOrderValue}");
+            #endregion
+
 
 
 
