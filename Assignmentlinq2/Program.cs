@@ -57,10 +57,17 @@
             #endregion
 
             #region q4
-          //  bool areAllSeafoodInStock =Source.ProductList
-          //.Where(product => product.Category == "Seafood")
-          // .All(product => product.UnitsInStock > 0);
-          //  Console.WriteLine($"\n4. All Seafood products in stock: {areAllSeafoodInStock}");
+            //  bool areAllSeafoodInStock =Source.ProductList
+            //.Where(product => product.Category == "Seafood")
+            // .All(product => product.UnitsInStock > 0);
+            //  Console.WriteLine($"\n4. All Seafood products in stock: {areAllSeafoodInStock}");
+
+            #endregion
+
+            #region q5
+            //int[] ids = { 3, 9, 13, 18 };
+            //bool containsNine = ids.Contains(9);
+            //Console.WriteLine($"\n5. IDs contain 9: {containsNine}");
 
             #endregion
         }
