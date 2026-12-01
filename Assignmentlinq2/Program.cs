@@ -95,6 +95,16 @@
             //}
             #endregion
 
+            #region q8
+            //var categoriesWithMoreThan3Products =Source.ProductList 
+            //    .GroupBy(product => product.Category)
+            //    .Where(categoryGroup => categoryGroup.Count() > 3)
+            //    .Select(categoryGroup => categoryGroup.Key);
+            //foreach (var category in categoriesWithMoreThan3Products)
+            //    Console.WriteLine(category);
+            #endregion
+            
+
 
 
 
