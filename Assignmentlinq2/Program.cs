@@ -118,6 +118,14 @@
             //    Console.WriteLine($"{item.Country} | Count: {item.Count} | TotalOrderValue: {item.TotalOrderValue}");
             #endregion
 
+            #region q12
+            //var distinctCategories =Source.ProductList
+            // .Select(product => product.Category)
+            // .Distinct();
+            //foreach (var category in distinctCategories)
+            //    Console.WriteLine(category);
+            #endregion
+
 
 
 
