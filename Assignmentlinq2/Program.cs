@@ -35,6 +35,17 @@
             //foreach (var product in top3ExpensiveProducts)
             //    Console.WriteLine($"{product.ProductName} - {product.UnitPrice}");
             #endregion
+
+            #region q2
+            //int pageNumber = 2;
+            //int pageSize = 5;
+            //var secondPageProducts =Source.ProductList
+            //    .Skip((pageNumber - 1) * pageSize)
+            //    .Take(pageSize);
+            //foreach (var product in secondPageProducts)
+            //    Console.WriteLine($"{product.ProductID} - {product.ProductName}");
+
+            #endregion
         }
 
     }
