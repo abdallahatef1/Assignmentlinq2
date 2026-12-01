@@ -55,6 +55,14 @@
             //    Console.WriteLine($"{product.ProductName} - {product.UnitPrice}");
 
             #endregion
+
+            #region q4
+          //  bool areAllSeafoodInStock =Source.ProductList
+          //.Where(product => product.Category == "Seafood")
+          // .All(product => product.UnitsInStock > 0);
+          //  Console.WriteLine($"\n4. All Seafood products in stock: {areAllSeafoodInStock}");
+
+            #endregion
         }
 
     }
