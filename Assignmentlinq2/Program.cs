@@ -151,6 +151,11 @@
             //Console.WriteLine($" Multiplication table of 7: {string.Join(", ", multiplicationTableOf7)}");
             #endregion
 
+            #region q19
+            //var evenNumbers = Enumerable.Range(1, 30).Where(number => number % 2 == 0);
+            //Console.WriteLine($" Even numbers 1-30: {string.Join(", ", evenNumbers)}");
+            #endregion
+
 
 
 
