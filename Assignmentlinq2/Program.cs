@@ -166,6 +166,17 @@
 
             #endregion
 
+            #region q21
+            //var productSoldToCustomer =Source.ProductList.Zip(
+            //Source.CustomerList,
+            //  (product, customer) => $"{product.ProductName} sold to {customer.CustomerName}");
+
+            //Console.WriteLine(" Products sold to customers:");
+            //foreach (var sentence in productSoldToCustomer)
+            //    Console.WriteLine(sentence);
+
+            #endregion
+
 
 
 
