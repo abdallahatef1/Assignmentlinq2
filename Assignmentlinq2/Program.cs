@@ -133,6 +133,13 @@
             //Console.WriteLine($"In setA but not in setB: {string.Join(", ", idsOnlyInSetA)}");
             #endregion
 
+            #region q14
+            //string[] list1 = { "Germany", "France", "UK", "Spain" };
+            //string[] list2 = { "france", "SPAIN", "Italy" };
+            //var countriesOnlyInList1 = list1.Except(list2, StringComparer.OrdinalIgnoreCase);
+            //Console.WriteLine($"\n14. In list1 but not in list2: {string.Join(", ", countriesOnlyInList1)}");
+            #endregion
+
 
 
 
