@@ -126,6 +126,13 @@
             //    Console.WriteLine(category);
             #endregion
 
+            #region q13
+            //int[] setA = { 1, 3, 5, 7, 9, 11, 13 };
+            //int[] setB = { 3, 6, 9, 12, 15, 13 };
+            //var idsOnlyInSetA = setA.Except(setB);
+            //Console.WriteLine($"In setA but not in setB: {string.Join(", ", idsOnlyInSetA)}");
+            #endregion
+
 
 
 
