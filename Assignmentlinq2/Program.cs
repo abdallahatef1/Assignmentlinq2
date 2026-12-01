@@ -26,7 +26,16 @@
             //var mostExpensivePrice =Source.ProductList.Max(product => product.UnitPrice);
             //Console.WriteLine($"Cheapest: {cheapestPrice}, Most expensive: {mostExpensivePrice}");
             #endregion
+            //===============================================================//
 
+            #region q1
+            //var top3ExpensiveProducts =Source.ProductList
+            // .OrderByDescending(product => product.UnitPrice)
+            // .Take(3);
+            //foreach (var product in top3ExpensiveProducts)
+            //    Console.WriteLine($"{product.ProductName} - {product.UnitPrice}");
+            #endregion
         }
+
     }
 }
