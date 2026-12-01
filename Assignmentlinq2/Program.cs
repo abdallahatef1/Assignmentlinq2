@@ -140,6 +140,14 @@
             //Console.WriteLine($"\n14. In list1 but not in list2: {string.Join(", ", countriesOnlyInList1)}");
             #endregion
 
+            #region q15
+            //Dictionary<int, Product> productsById =Source.ProductList
+            // .ToDictionary(product => product.ProductID);
+            //Console.WriteLine($"Product with ID 18: {productsById[18].ProductName}");
+            #endregion
+
+
+
 
 
 
