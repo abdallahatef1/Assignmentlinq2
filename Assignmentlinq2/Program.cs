@@ -70,6 +70,34 @@
             //Console.WriteLine($"\n5. IDs contain 9: {containsNine}");
 
             #endregion
+
+            #region q6
+            //var productsByCategory =Source.ProductList.GroupBy(product => product.Category);
+            //foreach (var categoryGroup in productsByCategory)
+            //    Console.WriteLine($"{categoryGroup.Key} : {categoryGroup.Count()}");
+
+            #endregion
+
+            #region q7
+
+            //var productNamesByCategory =Source.ProductList
+            //    .GroupBy(product => product.Category)
+            //    .Select(categoryGroup => new
+            //    {
+            //        Category = categoryGroup.Key,
+            //        ProductNames = categoryGroup.Select(product => product.ProductName)
+            //    });
+            //foreach (var item in productNamesByCategory)
+            //{
+            //    Console.WriteLine(item.Category);
+            //    foreach (var productName in item.ProductNames)
+            //        Console.WriteLine($"   {productName}");
+            //}
+            #endregion
+
+
+
+
         }
 
     }
