@@ -146,6 +146,12 @@
             //Console.WriteLine($"Product with ID 18: {productsById[18].ProductName}");
             #endregion
 
+            #region q18
+            //var multiplicationTableOf7 = Enumerable.Range(1, 10).Select(number => 7 * number);
+            //Console.WriteLine($" Multiplication table of 7: {string.Join(", ", multiplicationTableOf7)}");
+            #endregion
+
+
 
 
 
